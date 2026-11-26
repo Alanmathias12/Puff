@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Black Friday | Rota das Bebidas</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="top">BLACK FRIDAY DE 15 DIAS: até 25% off em caixa fechada · Frete grátis acima de R$ 800 · Pix com 5% extra</div>
+<header class="nav"><div class="wrap">
+<a class="logo" href="#">Puffy<b>Pods</b></a>
+<nav><a href="#produtos">Ofertas</a><a href="#clientes">Clientes</a><a href="#contato">Contato</a></nav>
+<button class="cartbtn" id="open">Pedido: <span id="n">0</span> · <span id="sub">R$ 0,00</span></button>
+</div></header>
+
+<section class="hero"><div class="wrap">
+<div>
+<span class="tag">Black Friday de 15 dias · até 11 de dezembro</span>
+<h1>As maiores ofertas do ano em <em>Pods</em>.</h1>
+<div class="clock" id="clock" aria-live="off"><div><strong id="d">00</strong><span>dias</span></div><div><strong id="h">00</strong><span>horas</span></div><div><strong id="m">00</strong><span>min</span></div><div><strong id="s">00</strong><span>seg</span></div></div>
+<p id="clocktxt">São 15 dias de ofertas, de 27/11 a 11/12 às 23h59, ou enquanto durar o estoque.</p>
+<a class="btn" href="#produtos">Aproveitar as ofertas</a>
+</div>
+<div class="slot heroimg has" data-slot="hero" style="background-image:url('img/hero.jpg');background-position:center 35%"><span class="ph">Clique aqui para adicionar a imagem principal</span><input type="file" accept="image/*" aria-label="Adicionar imagem principal"><button class="rm" type="button">Remover</button></div>
+</div></section>
+
+<div class="tiers"><div class="wrap">
+<div><b>Quanto mais você leva, mais economiza:</b></div>
+<div>R$ 500 → <b>+5%</b></div><div>R$ 1.000 → <b>+10%</b></div><div>R$ 2.000 → <b>+15%</b></div>
+</div></div>
+
+<section id="produtos"><div class="wrap">
+<h2>Ofertas de Black Friday</h2>
+<p class="sub">Preço por caixa. Monte o pedido e veja o desconto subir. Valores de exemplo.</p>
+<div class="tabs" id="tabs"></div>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<div class="slot banner" data-slot="banner"><span class="ph">Clique para adicionar uma imagem de banner (16:9)</span><input type="file" accept="image/*" aria-label="Adicionar imagem de banner"><button class="rm" type="button">Remover</button></div>
+<div><h2>Abasteça o estoque do fim de ano.</h2><p class="sub">Dezembro vende mais. Garanta caixas agora com preço de Black Friday e receba em até 48h.</p><a class="btn" href="#produtos">Montar pedido</a></div>
+</div></section>
+
+<section id="clientes"><div class="wrap">
+<h2>Quem compra, volta</h2><p class="sub">Comerciantes que abastecem o estoque com a gente.</p>
+<div class="quotes">
+<blockquote>“O fardo chega na porta e a conta fecha. Na Black Friday do ano passado dobrei o estoque.”<footer>Marcos, mercadinho em Taguatinga</footer></blockquote>
+<blockquote>“Atendimento rápido no WhatsApp e entrega no dia combinado.”<footer>Aline, lanchonete em Águas Claras</footer></blockquote>
+<blockquote>“A cerveja chega gelada na caixa e com nota. Parei de ter ruptura no fim de semana.”<footer>Rogério, bar em Ceilândia</footer></blockquote>
+</div></div></section>
+
+<footer class="site" id="contato"><div class="wrap">
+<div><div class="logo">Puffy<b>Pods</b></div><p>Distribuidora de bebidas para revenda. Atendimento de segunda a sexta, das 8h às 18h.</p></div>
+<div><strong>Atendimento</strong><p>WhatsApp: (00) 00000-0000</p><p>vendas@seudominio.com.br</p></div>
+<div><strong>Informações</strong><p>Política de entrega</p><p>Trocas e devoluções</p><p>Privacidade</p></div>
+<div class="legal">Bebidas alcoólicas são vendidas somente para maiores de 18 anos. Beba com moderação.</div>
+</div></footer>
+<a class="wa" href="https://wa.me/5500000000000">WhatsApp</a>
+
+<aside class="drawer" id="drawer" aria-label="Seu pedido">
+<button class="close" id="close">Fechar</button>
+<h3>Seu pedido</h3>
+<div class="lines" id="lines"></div>
+<div id="tiermsg" style="font-size:14px;color:var(--mut)"></div><div class="meter"><i id="bar"></i></div>
+<div class="tot"><span>Subtotal</span><span id="t1"></span></div>
+<div class="tot"><span id="dl">Desconto por volume</span><span id="t2"></span></div>
+<div class="tot"><span>Pix (5% extra)</span><span id="t3"></span></div>
+<div class="tot big"><span>Total no Pix</span><span id="t4"></span></div>
+<button class="btn" id="send" style="margin-top:12px;width:100%">Enviar pedido no WhatsApp</button>
+</aside>
+
+<script src="js/script.js"></script>
+</body>
+</html>
